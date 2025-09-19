@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+env/
+
+# PyTorch 模型
+*.pt
+*.pth
+
+# 数据文件
+data/
+datasets/
+runs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 文档或大文件（可选 LFS）
+*.pdf
+*.zip
+*.tar.gz
